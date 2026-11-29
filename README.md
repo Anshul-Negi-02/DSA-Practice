@@ -4,3 +4,4 @@
 | 2 | [Middle of Linked List](./GeeksForGeeks/Easy/Middle%20of%20Linked%20List) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/finding-middle-element-in-a-linked-list/1) | Easy | 28 Nov 2026 | 02:44 pm |
 | 3 | [Inorder Traversal](./GeeksForGeeks/Basic/Inorder%20Traversal) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/inorder-traversal/1) | Basic | 28 Nov 2026 | 02:50 pm |
 | 4 | [Intersection of Arrays with Distinct](./GeeksForGeeks/Easy/Intersection%20of%20Arrays%20with%20Distinct) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/intersection-of-two-arrays2404/1) | Easy | 28 Nov 2026 | 10:33 pm |
+| 5 | [Count Smaller in Array](./GeeksForGeeks/Basic/Count%20Smaller%20in%20Array) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/count-of-smaller-elements5947/1) | Basic | 29 Nov 2026 | 07:30 pm |
