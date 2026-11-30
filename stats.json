@@ -1,14 +1,14 @@
 {
-  "totalSolved": 7,
-  "currentStreak": 2,
-  "maxStreak": 2,
-  "lastSyncDate": "2026-11-29",
-  "todayCount": 3,
+  "totalSolved": 8,
+  "currentStreak": 3,
+  "maxStreak": 3,
+  "lastSyncDate": "2026-11-30",
+  "todayCount": 1,
   "difficultyCounts": {
     "easy": 2,
     "medium": 0,
     "hard": 0,
-    "basic": 5
+    "basic": 6
   },
   "syncedProblems": {
     "GeeksForGeeks_Count_Odd_and_Even": true,
@@ -17,15 +17,15 @@
     "GeeksForGeeks_Intersection_of_Arrays_with_Distinct": true,
     "GeeksForGeeks_Count_Smaller_in_Array": true,
     "GeeksForGeeks_Sum_Except_First_and_Last": true,
-    "GeeksForGeeks_Swap_kth_elements": true
+    "GeeksForGeeks_Swap_kth_elements": true,
+    "GeeksForGeeks_Palindrome_Array": true
   },
   "activityHistory": {
     "2026-11-28": 4,
-    "2026-11-29": 3
+    "2026-11-29": 3,
+    "2026-11-30": 1
   },
   "todayProblems": [
-    "Count Smaller in Array",
-    "Sum Except First and Last",
-    "Swap kth elements"
+    "Palindrome Array"
   ]
 }

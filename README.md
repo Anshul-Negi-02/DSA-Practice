@@ -7,3 +7,4 @@
 | 5 | [Count Smaller in Array](./GeeksForGeeks/Basic/Count%20Smaller%20in%20Array) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/count-of-smaller-elements5947/1) | Basic | 29 Nov 2026 | 07:30 pm |
 | 6 | [Sum Except First and Last](./GeeksForGeeks/Basic/Sum%20Except%20First%20and%20Last) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/max-length-chain/1) | Basic | 29 Nov 2026 | 07:36 pm |
 | 7 | [Swap kth elements](./GeeksForGeeks/Basic/Swap%20kth%20elements) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/swap-kth-elements5500/1) | Basic | 29 Nov 2026 | 08:25 pm |
+| 8 | [Palindrome Array](./GeeksForGeeks/Basic/Palindrome%20Array) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/perfect-arrays4645/1) | Basic | 30 Nov 2026 | 07:57 pm |
