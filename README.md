@@ -9,3 +9,4 @@
 | 7 | [Swap kth elements](./GeeksForGeeks/Basic/Swap%20kth%20elements) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/swap-kth-elements5500/1) | Basic | 29 Nov 2026 | 08:25 pm |
 | 8 | [Palindrome Array](./GeeksForGeeks/Basic/Palindrome%20Array) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/perfect-arrays4645/1) | Basic | 30 Nov 2026 | 07:57 pm |
 | 9 | [Bubble Sort](./GeeksForGeeks/Easy/Bubble%20Sort) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/bubble-sort/1) | Easy | 01 Dec 2026 | 10:42 pm |
+| 10 | [Selection Sort](./GeeksForGeeks/Easy/Selection%20Sort) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/selection-sort/1) | Easy | 01 Dec 2026 | 10:55 pm |
