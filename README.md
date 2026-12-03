@@ -10,3 +10,4 @@
 | 8 | [Palindrome Array](./GeeksForGeeks/Basic/Palindrome%20Array) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/perfect-arrays4645/1) | Basic | 30 Nov 2026 | 07:57 pm |
 | 9 | [Bubble Sort](./GeeksForGeeks/Easy/Bubble%20Sort) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/bubble-sort/1) | Easy | 01 Dec 2026 | 10:42 pm |
 | 10 | [Selection Sort](./GeeksForGeeks/Easy/Selection%20Sort) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/selection-sort/1) | Easy | 01 Dec 2026 | 10:55 pm |
+| 11 | [Odd or Even](./GeeksForGeeks/Easy/Odd%20or%20Even) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/odd-or-even3618/1) | Easy | 03 Dec 2026 | 08:20 pm |
