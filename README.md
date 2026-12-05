@@ -12,3 +12,4 @@
 | 10 | [Selection Sort](./GeeksForGeeks/Easy/Selection%20Sort) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/selection-sort/1) | Easy | 01 Dec 2026 | 10:55 pm |
 | 11 | [Odd or Even](./GeeksForGeeks/Easy/Odd%20or%20Even) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/odd-or-even3618/1) | Easy | 03 Dec 2026 | 08:20 pm |
 | 12 | [Value Equal to Position](./GeeksForGeeks/Basic/Value%20Equal%20to%20Position) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/value-equal-to-index-value1330/1?source=explore) | Basic | 04 Dec 2026 | 09:11 pm |
+| 13 | [Middle of Three](./GeeksForGeeks/Basic/Middle%20of%20Three) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/middle-of-three2926/1?source=explore) | Basic | 05 Dec 2026 | 10:33 pm |
