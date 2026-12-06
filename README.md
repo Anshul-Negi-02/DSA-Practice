@@ -14,3 +14,4 @@
 | 12 | [Value Equal to Position](./GeeksForGeeks/Basic/Value%20Equal%20to%20Position) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/value-equal-to-index-value1330/1?source=explore) | Basic | 04 Dec 2026 | 09:11 pm |
 | 13 | [Middle of Three](./GeeksForGeeks/Basic/Middle%20of%20Three) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/middle-of-three2926/1?source=explore) | Basic | 05 Dec 2026 | 10:33 pm |
 | 14 | [Square Root](./GeeksForGeeks/Easy/Square%20Root) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/square-root/1?source=explore) | Easy | 06 Dec 2026 | 11:10 pm |
+| 15 | [First and Last in Sorted](./GeeksForGeeks/Medium/First%20and%20Last%20in%20Sorted) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/first-and-last-occurrences-of-x3116/1) | Medium | 06 Dec 2026 | 11:33 pm |
