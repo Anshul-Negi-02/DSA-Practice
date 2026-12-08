@@ -16,3 +16,4 @@
 | 14 | [Square Root](./GeeksForGeeks/Easy/Square%20Root) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/square-root/1?source=explore) | Easy | 06 Dec 2026 | 11:10 pm |
 | 15 | [First and Last in Sorted](./GeeksForGeeks/Medium/First%20and%20Last%20in%20Sorted) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/first-and-last-occurrences-of-x3116/1) | Medium | 06 Dec 2026 | 11:33 pm |
 | 16 | [Floyd's Triangle](./GeeksForGeeks/Basic/Floyd's%20Triangle) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/floyds-triangle1222/1?source=explore) | Basic | 07 Dec 2026 | 10:41 pm |
+| 17 | [Array End Insert](./GeeksForGeeks/Basic/Array%20End%20Insert) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/array-insert-at-end/1?source=explore) | Basic | 08 Dec 2026 | 07:04 pm |
