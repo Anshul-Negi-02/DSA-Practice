@@ -18,3 +18,4 @@
 | 16 | [Floyd's Triangle](./GeeksForGeeks/Basic/Floyd's%20Triangle) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/floyds-triangle1222/1?source=explore) | Basic | 07 Dec 2026 | 10:41 pm |
 | 17 | [Array End Insert](./GeeksForGeeks/Basic/Array%20End%20Insert) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/array-insert-at-end/1?source=explore) | Basic | 08 Dec 2026 | 07:04 pm |
 | 18 | [Array Insert at Index](./GeeksForGeeks/Basic/Array%20Insert%20at%20Index) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/array-insert-at-index/1?source=explore) | Basic | 09 Dec 2026 | 08:24 pm |
+| 19 | [Absolute Value](./GeeksForGeeks/Basic/Absolute%20Value) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/absolute-value/1?source=explore) | Basic | 10 Dec 2026 | 08:21 pm |
