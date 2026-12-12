@@ -20,3 +20,4 @@
 | 18 | [Array Insert at Index](./GeeksForGeeks/Basic/Array%20Insert%20at%20Index) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/array-insert-at-index/1?source=explore) | Basic | 09 Dec 2026 | 08:24 pm |
 | 19 | [Absolute Value](./GeeksForGeeks/Basic/Absolute%20Value) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/absolute-value/1?source=explore) | Basic | 10 Dec 2026 | 08:21 pm |
 | 20 | [Print n to 1 Without Loop](./GeeksForGeeks/Basic/Print%20n%20to%201%20Without%20Loop) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/print-n-to-1-without-loop/1?source=explore) | Basic | 11 Dec 2026 | 06:37 pm |
+| 21 | [Pyramid Pattern](./GeeksForGeeks/Basic/Pyramid%20Pattern) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/pyramid-patterns/1) | Basic | 12 Dec 2026 | 10:24 pm |
