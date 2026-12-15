@@ -25,3 +25,4 @@
 | 23 | [Move all Negatives to End](./GeeksForGeeks/Easy/Move%20all%20Negatives%20to%20End) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/move-all-negative-elements-to-end1813/1?source=explore) | Easy | 13 Dec 2026 | 07:04 pm |
 | 24 | [Segregate 0s and 1s](./GeeksForGeeks/Easy/Segregate%200s%20and%201s) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/segregate-0s-and-1s5106/1?source=explore) | Easy | 14 Dec 2026 | 07:46 pm |
 | 25 | [Binary Search](./GeeksForGeeks/Basic/Binary%20Search) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/who-will-win-1587115621/1?source=explore) | Basic | 15 Dec 2026 | 05:49 pm |
+| 26 | [Missing in Array](./GeeksForGeeks/Easy/Missing%20in%20Array) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/missing-number-in-array1416/1?source=explore) | Easy | 15 Dec 2026 | 06:11 pm |
