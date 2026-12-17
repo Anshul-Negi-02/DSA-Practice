@@ -27,3 +27,4 @@
 | 25 | [Binary Search](./GeeksForGeeks/Basic/Binary%20Search) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/who-will-win-1587115621/1?source=explore) | Basic | 15 Dec 2026 | 05:49 pm |
 | 26 | [Missing in Array](./GeeksForGeeks/Easy/Missing%20in%20Array) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/missing-number-in-array1416/1?source=explore) | Easy | 15 Dec 2026 | 06:11 pm |
 | 27 | [Last Index of One](./GeeksForGeeks/Basic/Last%20Index%20of%20One) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/last-index-of-15847/1?source=explore) | Basic | 16 Dec 2026 | 06:25 pm |
+| 28 | [First 1 in Sorted Binary](./GeeksForGeeks/Basic/First%201%20in%20Sorted%20Binary) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/index-of-first-1-in-a-sorted-array-of-0s-and-1s4048/1?source=explore) | Basic | 17 Dec 2026 | 09:05 pm |
