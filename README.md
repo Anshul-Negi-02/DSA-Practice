@@ -29,3 +29,4 @@
 | 27 | [Last Index of One](./GeeksForGeeks/Basic/Last%20Index%20of%20One) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/last-index-of-15847/1?source=explore) | Basic | 16 Dec 2026 | 06:25 pm |
 | 28 | [First 1 in Sorted Binary](./GeeksForGeeks/Basic/First%201%20in%20Sorted%20Binary) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/index-of-first-1-in-a-sorted-array-of-0s-and-1s4048/1?source=explore) | Basic | 17 Dec 2026 | 09:05 pm |
 | 29 | [Insertion Sort](./GeeksForGeeks/Easy/Insertion%20Sort) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/insertion-sort/1) | Easy | 18 Dec 2026 | 07:25 pm |
+| 30 | [Palindrome String](./GeeksForGeeks/Basic/Palindrome%20String) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/palindrome-string0817/1?source=explore) | Basic | 20 Dec 2026 | 08:17 pm |
