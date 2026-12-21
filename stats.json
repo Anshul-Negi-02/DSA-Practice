@@ -1,14 +1,14 @@
 {
-  "totalSolved": 30,
-  "currentStreak": 1,
+  "totalSolved": 31,
+  "currentStreak": 2,
   "maxStreak": 16,
-  "lastSyncDate": "2026-12-20",
+  "lastSyncDate": "2026-12-21",
   "todayCount": 1,
   "difficultyCounts": {
     "easy": 11,
     "medium": 1,
     "hard": 0,
-    "basic": 18
+    "basic": 19
   },
   "syncedProblems": {
     "GeeksForGeeks_Count_Odd_and_Even": true,
@@ -40,7 +40,8 @@
     "GeeksForGeeks_Last_Index_of_One": true,
     "GeeksForGeeks_First_1_in_Sorted_Binary": true,
     "GeeksForGeeks_Insertion_Sort": true,
-    "GeeksForGeeks_Palindrome_String": true
+    "GeeksForGeeks_Palindrome_String": true,
+    "GeeksForGeeks_Rotate_Array_by_One": true
   },
   "activityHistory": {
     "2026-11-28": 4,
@@ -63,9 +64,10 @@
     "2026-12-16": 1,
     "2026-12-17": 1,
     "2026-12-18": 1,
-    "2026-12-20": 1
+    "2026-12-20": 1,
+    "2026-12-21": 1
   },
   "todayProblems": [
-    "Palindrome String"
+    "Rotate Array by One"
   ]
 }
