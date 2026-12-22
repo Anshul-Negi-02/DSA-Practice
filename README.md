@@ -31,3 +31,4 @@
 | 29 | [Insertion Sort](./GeeksForGeeks/Easy/Insertion%20Sort) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/insertion-sort/1) | Easy | 18 Dec 2026 | 07:25 pm |
 | 30 | [Palindrome String](./GeeksForGeeks/Basic/Palindrome%20String) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/palindrome-string0817/1?source=explore) | Basic | 20 Dec 2026 | 08:17 pm |
 | 31 | [Rotate Array by One](./GeeksForGeeks/Basic/Rotate%20Array%20by%20One) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/cyclically-rotate-an-array-by-one2614/1?source=explore) | Basic | 21 Dec 2026 | 10:17 pm |
+| 32 | [Array fill](./GeeksForGeeks/Basic/Array%20fill) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/vector-fill/1?source=explore) | Basic | 22 Dec 2026 | 07:59 pm |
