@@ -33,3 +33,4 @@
 | 31 | [Rotate Array by One](./GeeksForGeeks/Basic/Rotate%20Array%20by%20One) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/cyclically-rotate-an-array-by-one2614/1?source=explore) | Basic | 21 Dec 2026 | 10:17 pm |
 | 32 | [Array fill](./GeeksForGeeks/Basic/Array%20fill) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/vector-fill/1?source=explore) | Basic | 22 Dec 2026 | 07:59 pm |
 | 33 | [Elements Less Than K](./GeeksForGeeks/Basic/Elements%20Less%20Than%20K) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/elements-less-than-k/1?source=explore) | Basic | 22 Dec 2026 | 08:01 pm |
+| 34 | [Check Identical Arrays](./GeeksForGeeks/Basic/Check%20Identical%20Arrays) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/equals-method/1?source=explore) | Basic | 22 Dec 2026 | 08:11 pm |
