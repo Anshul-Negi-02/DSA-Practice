@@ -35,3 +35,4 @@
 | 33 | [Elements Less Than K](./GeeksForGeeks/Basic/Elements%20Less%20Than%20K) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/elements-less-than-k/1?source=explore) | Basic | 22 Dec 2026 | 08:01 pm |
 | 34 | [Check Identical Arrays](./GeeksForGeeks/Basic/Check%20Identical%20Arrays) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/equals-method/1?source=explore) | Basic | 22 Dec 2026 | 08:11 pm |
 | 35 | [Sum of Array](./GeeksForGeeks/Basic/Sum%20of%20Array) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/sum-all-array-elements/1?source=explore) | Basic | 23 Dec 2026 | 05:50 pm |
+| 36 | [Alternates in Array](./GeeksForGeeks/Basic/Alternates%20in%20Array) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/print-alternate-elements-of-an-array/1?source=explore) | Basic | 23 Dec 2026 | 05:55 pm |
