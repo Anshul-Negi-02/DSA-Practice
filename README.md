@@ -36,3 +36,4 @@
 | 34 | [Check Identical Arrays](./GeeksForGeeks/Basic/Check%20Identical%20Arrays) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/equals-method/1?source=explore) | Basic | 22 Dec 2026 | 08:11 pm |
 | 35 | [Sum of Array](./GeeksForGeeks/Basic/Sum%20of%20Array) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/sum-all-array-elements/1?source=explore) | Basic | 23 Dec 2026 | 05:50 pm |
 | 36 | [Alternates in Array](./GeeksForGeeks/Basic/Alternates%20in%20Array) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/print-alternate-elements-of-an-array/1?source=explore) | Basic | 23 Dec 2026 | 05:55 pm |
+| 37 | [Implement Lower Bound](./GeeksForGeeks/Easy/Implement%20Lower%20Bound) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/implement-lower-bound/1?source=explore) | Easy | 23 Dec 2026 | 06:07 pm |
