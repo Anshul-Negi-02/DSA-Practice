@@ -39,3 +39,4 @@
 | 37 | [Implement Lower Bound](./GeeksForGeeks/Easy/Implement%20Lower%20Bound) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/implement-lower-bound/1?source=explore) | Easy | 23 Dec 2026 | 06:07 pm |
 | 38 | [Adjacent XOR Transformation](./GeeksForGeeks/Basic/Adjacent%20XOR%20Transformation) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/game-with-nos3123/1?source=explore) | Basic | 24 Dec 2026 | 08:20 pm |
 | 39 | [Remove Consonants](./GeeksForGeeks/Basic/Remove%20Consonants) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/c-program-to-remove-consonants-from-a-string1945/1?source=explore) | Basic | 25 Dec 2026 | 08:42 pm |
+| 40 | [Second Largest](./GeeksForGeeks/Easy/Second%20Largest) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/second-largest3735/1?source=explore) | Easy | 26 Dec 2026 | 10:22 pm |
