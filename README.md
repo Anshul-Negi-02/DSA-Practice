@@ -40,3 +40,4 @@
 | 38 | [Adjacent XOR Transformation](./GeeksForGeeks/Basic/Adjacent%20XOR%20Transformation) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/game-with-nos3123/1?source=explore) | Basic | 24 Dec 2026 | 08:20 pm |
 | 39 | [Remove Consonants](./GeeksForGeeks/Basic/Remove%20Consonants) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/c-program-to-remove-consonants-from-a-string1945/1?source=explore) | Basic | 25 Dec 2026 | 08:42 pm |
 | 40 | [Second Largest](./GeeksForGeeks/Easy/Second%20Largest) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/second-largest3735/1?source=explore) | Easy | 26 Dec 2026 | 10:22 pm |
+| 41 | [Reverse String with Spaces Intact](./GeeksForGeeks/Basic/Reverse%20String%20with%20Spaces%20Intact) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/reverse-a-string-with-spaces-intact5213/1?source=explore) | Basic | 28 Dec 2026 | 10:21 pm |
