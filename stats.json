@@ -1,14 +1,14 @@
 {
-  "totalSolved": 41,
-  "currentStreak": 1,
+  "totalSolved": 42,
+  "currentStreak": 2,
   "maxStreak": 16,
-  "lastSyncDate": "2026-12-28",
+  "lastSyncDate": "2026-12-29",
   "todayCount": 1,
   "difficultyCounts": {
     "easy": 13,
     "medium": 1,
     "hard": 0,
-    "basic": 27
+    "basic": 28
   },
   "syncedProblems": {
     "GeeksForGeeks_Count_Odd_and_Even": true,
@@ -51,7 +51,8 @@
     "GeeksForGeeks_Adjacent_XOR_Transformation": true,
     "GeeksForGeeks_Remove_Consonants": true,
     "GeeksForGeeks_Second_Largest": true,
-    "GeeksForGeeks_Reverse_String_with_Spaces_Intact": true
+    "GeeksForGeeks_Reverse_String_with_Spaces_Intact": true,
+    "GeeksForGeeks_Sum_Array_Puzzle": true
   },
   "activityHistory": {
     "2026-11-28": 4,
@@ -81,9 +82,10 @@
     "2026-12-24": 1,
     "2026-12-25": 1,
     "2026-12-26": 1,
-    "2026-12-28": 1
+    "2026-12-28": 1,
+    "2026-12-29": 1
   },
   "todayProblems": [
-    "Reverse String with Spaces Intact"
+    "Sum Array Puzzle"
   ]
 }
