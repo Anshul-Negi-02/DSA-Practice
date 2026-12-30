@@ -42,3 +42,4 @@
 | 40 | [Second Largest](./GeeksForGeeks/Easy/Second%20Largest) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/second-largest3735/1?source=explore) | Easy | 26 Dec 2026 | 10:22 pm |
 | 41 | [Reverse String with Spaces Intact](./GeeksForGeeks/Basic/Reverse%20String%20with%20Spaces%20Intact) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/reverse-a-string-with-spaces-intact5213/1?source=explore) | Basic | 28 Dec 2026 | 10:21 pm |
 | 42 | [Sum Array Puzzle](./GeeksForGeeks/Basic/Sum%20Array%20Puzzle) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/sum-array-puzzle/1?source=explore) | Basic | 29 Dec 2026 | 07:16 pm |
+| 43 | [K-th of Two Sorted Arrays](./GeeksForGeeks/Medium/K-th%20of%20Two%20Sorted%20Arrays) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/k-th-element-of-two-sorted-array1317/1?source=explore) | Medium | 30 Dec 2026 | 09:23 pm |
