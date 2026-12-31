@@ -44,3 +44,4 @@
 | 42 | [Sum Array Puzzle](./GeeksForGeeks/Basic/Sum%20Array%20Puzzle) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/sum-array-puzzle/1?source=explore) | Basic | 29 Dec 2026 | 07:16 pm |
 | 43 | [K-th of Two Sorted Arrays](./GeeksForGeeks/Medium/K-th%20of%20Two%20Sorted%20Arrays) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/k-th-element-of-two-sorted-array1317/1?source=explore) | Medium | 30 Dec 2026 | 09:23 pm |
 | 44 | [Two Sum](./LeetCode/Easy/Two%20Sum) | [LeetCode](https://leetcode.com/problems/two-sum/) | Easy | 31 Dec 2026 | 12:20 pm |
+| 45 | [Search Insert Position](./LeetCode/Easy/Search%20Insert%20Position) | [LeetCode](https://leetcode.com/problems/search-insert-position/) | Easy | 31 Dec 2026 | 12:49 pm |
