@@ -48,3 +48,4 @@
 | 46 | [Container With Most Water](./LeetCode/Medium/Container%20With%20Most%20Water) | [LeetCode](https://leetcode.com/problems/container-with-most-water/) | Medium | 31 Dec 2026 | 01:17 pm |
 | 47 | [Reverse String](./GeeksForGeeks/Basic/Reverse%20String) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/reverse-a-string/1?source=explore) | Basic | 31 Dec 2026 | 04:11 pm |
 | 48 | [Even Positioned Characters in a String](./GeeksForGeeks/Basic/Even%20Positioned%20Characters%20in%20a%20String) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/for-loop-2/1?source=explore) | Basic | 31 Dec 2026 | 04:15 pm |
+| 49 | [Check for Binary String](./GeeksForGeeks/Basic/Check%20for%20Binary%20String) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/check-for-binary/1?source=explore) | Basic | 31 Dec 2026 | 04:21 pm |
