@@ -51,3 +51,4 @@
 | 49 | [Check for Binary String](./GeeksForGeeks/Basic/Check%20for%20Binary%20String) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/check-for-binary/1?source=explore) | Basic | 31 Dec 2026 | 04:21 pm |
 | 50 | [Convert String to Lower Case](./GeeksForGeeks/Basic/Convert%20String%20to%20Lower%20Case) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/convert-string-to-lowercase/1?source=explore) | Basic | 01 Jan 2027 | 06:43 pm |
 | 51 | [Print with New Line](./GeeksForGeeks/Basic/Print%20with%20New%20Line) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/the-new-line/1?source=explore) | Basic | 01 Jan 2027 | 06:56 pm |
+| 52 | [Remove Spaces](./GeeksForGeeks/Basic/Remove%20Spaces) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/remove-spaces0128/1?source=explore) | Basic | 01 Jan 2027 | 07:19 pm |

@@ -1,14 +1,14 @@
 {
-  "totalSolved": 51,
+  "totalSolved": 52,
   "currentStreak": 5,
   "maxStreak": 16,
   "lastSyncDate": "2027-01-01",
-  "todayCount": 2,
+  "todayCount": 3,
   "difficultyCounts": {
     "easy": 15,
     "medium": 3,
     "hard": 0,
-    "basic": 33
+    "basic": 34
   },
   "syncedProblems": {
     "GeeksForGeeks_Count_Odd_and_Even": true,
@@ -61,7 +61,8 @@
     "GeeksForGeeks_Even_Positioned_Characters_in_a_String": true,
     "GeeksForGeeks_Check_for_Binary_String": true,
     "GeeksForGeeks_Convert_String_to_Lower_Case": true,
-    "GeeksForGeeks_Print_with_New_Line": true
+    "GeeksForGeeks_Print_with_New_Line": true,
+    "GeeksForGeeks_Remove_Spaces": true
   },
   "activityHistory": {
     "2026-11-28": 4,
@@ -95,10 +96,11 @@
     "2026-12-29": 1,
     "2026-12-30": 1,
     "2026-12-31": 6,
-    "2027-01-01": 2
+    "2027-01-01": 3
   },
   "todayProblems": [
     "Convert String to Lower Case",
-    "Print with New Line"
+    "Print with New Line",
+    "Remove Spaces"
   ]
 }
