@@ -53,3 +53,4 @@
 | 51 | [Print with New Line](./GeeksForGeeks/Basic/Print%20with%20New%20Line) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/the-new-line/1?source=explore) | Basic | 01 Jan 2027 | 06:56 pm |
 | 52 | [Remove Spaces](./GeeksForGeeks/Basic/Remove%20Spaces) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/remove-spaces0128/1?source=explore) | Basic | 01 Jan 2027 | 07:19 pm |
 | 53 | [Remove Duplicates from Sorted Array](./LeetCode/Easy/Remove%20Duplicates%20from%20Sorted%20Array) | [LeetCode](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | Easy | 01 Jan 2027 | 07:38 pm |
+| 54 | [Double with Every Match](./GeeksForGeeks/Basic/Double%20with%20Every%20Match) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/doubling-the-value4859/1?source=explore) | Basic | 02 Jan 2027 | 05:53 pm |

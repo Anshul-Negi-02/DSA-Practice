@@ -1,14 +1,14 @@
 {
-  "totalSolved": 53,
-  "currentStreak": 5,
+  "totalSolved": 54,
+  "currentStreak": 6,
   "maxStreak": 16,
-  "lastSyncDate": "2027-01-01",
-  "todayCount": 4,
+  "lastSyncDate": "2027-01-02",
+  "todayCount": 1,
   "difficultyCounts": {
     "easy": 16,
     "medium": 3,
     "hard": 0,
-    "basic": 34
+    "basic": 35
   },
   "syncedProblems": {
     "GeeksForGeeks_Count_Odd_and_Even": true,
@@ -63,7 +63,8 @@
     "GeeksForGeeks_Convert_String_to_Lower_Case": true,
     "GeeksForGeeks_Print_with_New_Line": true,
     "GeeksForGeeks_Remove_Spaces": true,
-    "LeetCode_Remove_Duplicates_from_Sorted_Array": true
+    "LeetCode_Remove_Duplicates_from_Sorted_Array": true,
+    "GeeksForGeeks_Double_with_Every_Match": true
   },
   "activityHistory": {
     "2026-11-28": 4,
@@ -97,12 +98,10 @@
     "2026-12-29": 1,
     "2026-12-30": 1,
     "2026-12-31": 6,
-    "2027-01-01": 4
+    "2027-01-01": 4,
+    "2027-01-02": 1
   },
   "todayProblems": [
-    "Convert String to Lower Case",
-    "Print with New Line",
-    "Remove Spaces",
-    "Remove Duplicates from Sorted Array"
+    "Double with Every Match"
   ]
 }
